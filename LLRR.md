@@ -22,7 +22,7 @@ We set up a random walk process with the following properties:
 
 Illustration: The turmite has made a random walk (blue path) and has impacted the boundary (white curve). The area in red (to the left of the line from the impact point to the origin) is now forbidden and moves into it are ignored.
 
-Starting from a semi-circle, as shown above, we find that the boundary has more impacts on the right. Over many runs we collect the number of impacts at each point along the boundary. We can then adjust the boundary and start from scratch. If every point on the boundary gets the same number of impacts on average then no further changes are needed and we say the process has converged.
+Starting from a symmetrical shape, as shown above, we find that the boundary has more impacts on the right. Over many runs we collect the number of impacts at each point along the boundary. We can then adjust the boundary and start from scratch. If every point on the boundary gets the same number of impacts on average then no further changes are needed and we say the process has converged.
 
 ## Implementation:
 
