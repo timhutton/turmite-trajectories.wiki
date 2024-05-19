@@ -21,6 +21,10 @@ Illustration: The turmite has made a random walk (blue path) and has impacted th
 
 Starting from a semi-circle, as shown above, we find that the boundary has more impacts on the right. Over many runs we collect the number of impacts at each point along the boundary. We can then adjust the boundary and start from scratch. If every point on the boundary gets the same number of impacts on average then no further changes are needed and we say the process has converged.
 
+## Implementation:
+
+See shape_test.cpp in the repo. The boundary is parameterised in polar coordinates. After each run we adjust the radii at each angle to attempt to correct the shape. It does seem to converge.
+
 ## Results:
 
 At commit 4f682ab. Black line: cardioid. White line: result of random walk simulation process.
