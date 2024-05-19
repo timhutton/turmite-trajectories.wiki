@@ -15,7 +15,10 @@ We set up a random walk process with the following properties:
 - The turmite may hit the boundary multiple times. We note each impact and update bx,by each time.
 - Eventually the turmite will cross the x-axis (y < sy). We reset bx,by and reset the turmite to sx,sy.
 
-<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/0d733dbc-48ea-4612-90ac-fb8feb8a21ab"></img>
+<!--<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/0d733dbc-48ea-4612-90ac-fb8feb8a21ab"></img>-->
+
+<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/24d5bcb8-765e-4c32-ab53-5337b651fcaa"></img>
+
 
 Illustration: The turmite has made a random walk (blue path) and has impacted the boundary (white curve). The area in red (to the left of the line from the impact point to the origin) is now forbidden and moves into it are ignored.
 
