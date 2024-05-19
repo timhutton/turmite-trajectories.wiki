@@ -44,3 +44,7 @@ But the shape isn't quite correct. The indentations are both too prominent.
 ### TODO:
 
 - Are the details of the implementation critical, or is the random walk process as described above flawed?
+- Instead of a random walk that crosses itself, perhaps try sampling in a different way:
+  - Start with a short loop that returns to the origin.
+  - Grow+move each section of it at random, as long as no self-intersection occurs and as long as it doesn't cross the boundary.
+  - Can we then show that this process hits the boundary equally along its length (for the converged shape)?
