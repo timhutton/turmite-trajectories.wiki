@@ -23,4 +23,5 @@ Starting from a semi-circle, as shown above, we find that the boundary has more 
 
 ## Results:
 
-pending
+At commit 4f682ab. Black line: cardioid. White line: result of random walk simulation process.
+![image](https://github.com/timhutton/turmite-trajectories/assets/647092/03820bbd-4177-4e72-8aae-6927e15d0a1e)
