@@ -27,13 +27,20 @@ See shape_test.cpp in the repo. The boundary is parameterised in polar coordinat
 
 ## Results:
 
-At commit 4f682ab. Black line: cardioid. White line: result of random walk simulation process.
+At commit 4f682ab.
+
+White line: result of our random walk simulation process.
+
+![image](https://github.com/timhutton/turmite-trajectories/assets/647092/332f3d2c-1acb-4a62-a4dd-b9e8748e6685)
+
+Show on top of LLRR. Black line: cardioid. White line: result of our random walk simulation process.
+
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/03820bbd-4177-4e72-8aae-6927e15d0a1e)
 
 It has many of the correct properties, of two indentations, with the left one being closer to the origin and more prominent.
 
 But the shape isn't quite correct. The indentations are both too prominent.
 
-# TODO:
+### TODO:
 
 - Are the details of the implementation critical, or is the random walk process as described above flawed?
