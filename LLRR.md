@@ -29,3 +29,7 @@ See shape_test.cpp in the repo. The boundary is parameterised in polar coordinat
 
 At commit 4f682ab. Black line: cardioid. White line: result of random walk simulation process.
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/03820bbd-4177-4e72-8aae-6927e15d0a1e)
+
+It has many of the correct properties, of two indentations, with the left one being closer to the origin and more prominent.
+
+But the shape isn't quite correct. The indentations are both too prominent.
