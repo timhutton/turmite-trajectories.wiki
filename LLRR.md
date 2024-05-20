@@ -7,7 +7,7 @@ Using these things we think we know:
   - When the turmite hits the edge of its shape it turns left. (The first L in its name.)
 
 We set up a random walk process with the following properties:
-- The turmite starts at the origin O.
+- The turmite starts at the origin O facing south.
 - We draw a boundary with some shape around the origin.
 - Each step is to one of the 4 neighbors at random.
 - If the turmite hits the boundary we make a note of where on the boundary it hits: B. We then undo this last step.
