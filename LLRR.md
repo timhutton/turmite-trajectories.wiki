@@ -21,7 +21,7 @@ We set up a random walk process with the following properties:
 
 <img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/2bb0bf19-7c55-4b85-8279-47bcbfc70781"></img>
 
-Illustration: Starting from the origin O (center), the turmite has made a random walk (blue path) and has impacted the boundary (white curve) at B. The area in red (to the left of the line OB from the origin to the impact point) is now forbidden and moves into it are ignored.
+Illustration: Starting from the origin O (center), the turmite has made a random walk (blue path) and has impacted the boundary (white curve) at B. The area in red (to the left of the line OB from the origin to the impact point) is now forbidden and moves into it are ignored. We restart when the turmite crosses the x-axis (horizontal line through O).
 
 Starting from a shape with left-right symmetry, as shown above, we find that the boundary has more impacts on the right. Over many runs we collect the number of impacts at each point along the boundary. We can then adjust the boundary and start from scratch. (The top half of the boundary is the same as the bottom.) If every point on the boundary gets the same number of impacts on average then no further changes are needed and we say the process has converged.
 
