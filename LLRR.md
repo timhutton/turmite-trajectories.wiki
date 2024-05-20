@@ -17,12 +17,13 @@ We set up a random walk process with the following properties:
 
 <!--<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/0d733dbc-48ea-4612-90ac-fb8feb8a21ab"></img>-->
 
-<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/24d5bcb8-765e-4c32-ab53-5337b651fcaa"></img>
+<!--<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/24d5bcb8-765e-4c32-ab53-5337b651fcaa"></img>-->
 
+<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/ff35f919-bec5-4eaa-8f36-4e9ec0a2d82a"></img>
 
-Illustration: Starting from the origin (top middle), the turmite has made a random walk (blue path) and has impacted the boundary (white curve). The area in red (to the left of the line from the impact point to the origin) is now forbidden and moves into it are ignored.
+Illustration: Starting from the origin (center), the turmite has made a random walk (blue path) and has impacted the boundary (white curve). The area in red (to the left of the line from the impact point to the origin) is now forbidden and moves into it are ignored.
 
-Starting from a symmetrical shape, as shown above, we find that the boundary has more impacts on the right. Over many runs we collect the number of impacts at each point along the boundary. We can then adjust the boundary and start from scratch. If every point on the boundary gets the same number of impacts on average then no further changes are needed and we say the process has converged.
+Starting from a symmetrical shape, as shown above, we find that the boundary has more impacts on the right. Over many runs we collect the number of impacts at each point along the boundary. We can then adjust the boundary and start from scratch. (The top half of the boundary is the same as the bottom.) If every point on the boundary gets the same number of impacts on average then no further changes are needed and we say the process has converged.
 
 ## Implementation:
 
