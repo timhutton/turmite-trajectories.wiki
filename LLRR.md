@@ -2,25 +2,25 @@
 
 Using these things we think we know:
 - In the general case (from a noisy starting point), the LLRR turmite makes a random walk.
-- When starting from everything in state 0 (and pointing south, without loss of generality):
+- When starting from everything in state 0 (and starting at the origin and pointing south, without loss of generality):
   - The turmite maintains the bilateral symmetry by mirroring its path when it crosses the x-axis. This leads it back to the origin. See the Further Travels with My Ant paper.
   - When the turmite hits the edge of its shape it turns left. (The first L in its name.)
 
 We set up a random walk process with the following properties:
-- The turmite starts at sx, sy.
-- We draw a boundary with some shape around sx,sy.
+- The turmite starts at the origin.
+- We draw a boundary with some shape around the origin.
 - Each step is to one of the 4 neighbors at random.
-- If the turmite hits the boundary we make a note of where on the boundary it hits: bx, by. We then undo this last step.
-- We forbid the turmite from entering the region to the left of the line (sx,sy)-(bx,by). Steps that cross this line are ignored.
-- The turmite may hit the boundary multiple times. We note each impact and update bx,by each time.
-- Eventually the turmite will cross the x-axis (y < sy). We reset bx,by and reset the turmite to sx,sy.
+- If the turmite hits the boundary we make a note of where on the boundary it hits: B. We then undo this last step.
+- We forbid the turmite from entering the region to the left of the line origin-B. Steps that cross this line are ignored.
+- The turmite may hit the boundary multiple times. We note each impact and update B each time.
+- Eventually the turmite will cross the x-axis. We reset B and reset the turmite to the origin.
 
 <!--<img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/0d733dbc-48ea-4612-90ac-fb8feb8a21ab"></img>-->
 
 <img width="800px" src="https://github.com/timhutton/turmite-trajectories/assets/647092/24d5bcb8-765e-4c32-ab53-5337b651fcaa"></img>
 
 
-Illustration: The turmite has made a random walk (blue path) and has impacted the boundary (white curve). The area in red (to the left of the line from the impact point to the origin) is now forbidden and moves into it are ignored.
+Illustration: Starting from the origin (top middle), the turmite has made a random walk (blue path) and has impacted the boundary (white curve). The area in red (to the left of the line from the impact point to the origin) is now forbidden and moves into it are ignored.
 
 Starting from a symmetrical shape, as shown above, we find that the boundary has more impacts on the right. Over many runs we collect the number of impacts at each point along the boundary. We can then adjust the boundary and start from scratch. If every point on the boundary gets the same number of impacts on average then no further changes are needed and we say the process has converged.
 
