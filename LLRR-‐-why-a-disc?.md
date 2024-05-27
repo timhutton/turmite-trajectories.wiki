@@ -18,10 +18,14 @@ Experiment 2: Let's look at the Truchet tiling (from the Further Travels with my
 
 ![random_truchet_disc_paths](https://github.com/timhutton/turmite-trajectories/assets/647092/dc52a478-9928-4d04-8817-8946e1bebe81)
 
-From this very limited sample we notice that the paths are quite long in general, and seem to cover most of the disk. [Can we measure this? Prove this?]
+On a larger disc:
+
+![random_truchet_disc_paths_larger](https://github.com/timhutton/turmite-trajectories/assets/647092/cebdb880-9b93-41bb-9529-afa92820ec3f)
+
+From this very limited sample we notice that quite often the paths are very long and reach across the disc. [Can we measure this? Prove this?]
 
 As the turmite flips the Truchet tiles it will change the path but not those statistical properties. Thus a disc will tend to grow from its center, not the turmite's position?
 
 Work in progress! Not a proof!
 
-Commit: dd0e22f (HEAD -> starting_disc, origin/starting_disc) Make animation of the off-center growing disc, which is clearer.
+Commit: 4342ece (HEAD -> starting_disc, origin/starting_disc) Larger world
