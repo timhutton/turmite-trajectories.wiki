@@ -10,11 +10,11 @@ By looking at the trails (the last 10k steps of each million steps) we notice th
 How does the turmite navigate back to the origin so frequently?
 -->
 
-If we initialize the turmite off-center inside a disc of random states (uniform over 0,1,2,3), we notice that the disc grows from the disc center (big white dot), not the turmite starting point (small white dot):
+Experiment 1: If we initialize the turmite off-center inside a disc of random states (uniform over 0,1,2,3), we notice that the disc grows from the disc center (big white dot), not the turmite starting point (small white dot):
 
 ![off_center_disc_growth2](https://github.com/timhutton/turmite-trajectories/assets/647092/c3257d02-a1de-4b75-a3ff-9fae97b81907)
 
-Let's look at the Truchet tiling (from the Further Travels with my Ant paper) for a disc of random states in a field of state 0. The path ahead of the off-center turmite (discounting changes it will make) is shown.
+Experiment 2: Let's look at the Truchet tiling (from the Further Travels with my Ant paper) for a disc of random states in a field of state 0. The path ahead of the off-center turmite (discounting changes it will make) is shown.
 
 ![random_truchet_disc_paths](https://github.com/timhutton/turmite-trajectories/assets/647092/dc52a478-9928-4d04-8817-8946e1bebe81)
 
