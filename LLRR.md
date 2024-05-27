@@ -1,5 +1,9 @@
 # Is there a satisfying explanation for the almost-cardioid shape of LLRR?
 
+Starting on a field of state 0, LLRR grows like this - why?
+
+![apple_growth_shorter](https://github.com/timhutton/turmite-trajectories/assets/647092/b2c3f1ee-9da9-49c7-8fd2-e002ae9a0422)
+
 Using these things we think we know:
 - In the general case (from a noisy starting point), the LLRR turmite makes a random walk.
 - When starting from everything in state 0 (and starting at the origin and pointing south, without loss of generality):
