@@ -22,7 +22,7 @@ On a larger disc:
 
 ![random_truchet_disc_paths_larger](https://github.com/timhutton/turmite-trajectories/assets/647092/cebdb880-9b93-41bb-9529-afa92820ec3f)
 
-From this very limited sample we notice that quite often the paths are very long and reach across the disc. [Can we measure this? Prove this?]
+From this very limited sample we notice that quite often the paths are very long and reach across the disc. By the time the disc has grown by one cell all around the centroid of the path taken will be very close to the center of the disc, unlike for the same number of steps with a random walk. [Can we measure this? Prove this?]
 
 As the turmite flips the Truchet tiles it will change the path but not those statistical properties. Thus a disc will tend to grow from its center, not the turmite's position?
 
