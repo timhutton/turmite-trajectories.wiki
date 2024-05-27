@@ -23,3 +23,5 @@ From this very limited sample we notice that the paths are quite long in general
 As the turmite flips the Truchet tiles it will change the path but not those statistical properties. Thus a disc will tend to grow from its center, not the turmite's position?
 
 Work in progress! Not a proof!
+
+Commit: dd0e22f (HEAD -> starting_disc, origin/starting_disc) Make animation of the off-center growing disc, which is clearer.
