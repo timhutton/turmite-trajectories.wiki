@@ -1,14 +1,16 @@
-## Method:
+Take an infinite Truchet tiling all in the same state. Randomly flip tiles inside a disc of radius R. Pick a point inside the disc. It lies on a loop. What is the expected path length? Does it scale with the size of the disc?
 
-Take an infinite Truchet tiling all in the same state. Randomly flip tiles inside a disc of radius R. Pick a point inside the disc. It lies on a loop. What is the expected path length?
+Pickover [1] found that "the fraction of closed circles is approximately 0.054 and the fraction of dumbbell shapes is approximately 0.0125" (reported in [2]).
 
 Some example paths:
 
 <img height="370" src="https://github.com/timhutton/turmite-trajectories/assets/647092/dc52a478-9928-4d04-8817-8946e1bebe81" />
 
-## Results:
+## Method:
 
-For a disc of radius R with measured area on the grid A, we find the loop length relative to A. Then for different disc sizes we take 10k samples and make a histogram:
+For a disc of radius R with measured area on the grid A, we find the loop length relative to A. Then for different disc sizes we take 10k samples and make a histogram.
+
+## Results:
 
 loop length per unit area | R=50 | R=100 | R=200 | R=400 | R=800
 --|--|--|--|--|--
@@ -34,3 +36,8 @@ As a graph:
 If this sort of path length analysis applies to LLRR when growing an orange, it implies that as the orange becomes large it will become unstable and deform, as the turmite will hit the boundary more often than it travels around the whole disc. (I think.)
 
 One interesting thing I notice is that all the graphs seem to have a plateau at around 330.
+
+## References
+
+[1] Pickover, C. A. "Picturing Randomness with Truchet Tiles." J. Recr. Math. 21, 256-259, 1989. (I can't find a copy.)
+[2] https://mathworld.wolfram.com/TruchetTiling.html
