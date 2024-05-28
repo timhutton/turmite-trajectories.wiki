@@ -41,6 +41,8 @@ White line: result of our random walk simulation process.
 
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/332f3d2c-1acb-4a62-a4dd-b9e8748e6685)
 
+TODO: add animation of development from circle.
+
 Show on top of LLRR. Black line: cardioid. White line: result of our random walk simulation process.
 
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/03820bbd-4177-4e72-8aae-6927e15d0a1e)
