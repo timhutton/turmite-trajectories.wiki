@@ -26,7 +26,7 @@ On a larger disc:
 
 From this very limited sample we notice that quite often the paths are very long and reach across the disc. By the time the disc has grown by one cell all around the centroid of the path taken will be very close to the center of the disc, unlike for the same number of steps with a random walk. [Can we measure this? Prove this?]
 
-As the turmite flips the Truchet tiles it will change the path. But flips are somewhat infrequent? 
+As the turmite flips the Truchet tiles it will change the path. But flips are somewhat infrequent? Hot cells (states 1 and 3) are only a third of all the cells in the visited area. (See [LLRR - frequency of states](https://github.com/timhutton/turmite-trajectories/wiki/LLRR-%E2%80%90-frequency-of-states).)
 
 My previous mental model of a random walk was: take steps N/S/E/W at random. After N steps the centroid of the walk would be at the starting position. For a turmite near the edge of a disc this would cause more growth on that side, which is not what we see.
 
