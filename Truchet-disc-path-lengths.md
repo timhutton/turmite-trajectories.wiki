@@ -1,3 +1,5 @@
+## Method:
+
 Take an infinite Truchet tiling all in the same state. Randomly flip tiles inside a disc of radius R. Pick a point inside the disc. It lies on a loop. What is the expected path length?
 
 Some example paths:
