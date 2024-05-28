@@ -1,0 +1,12 @@
+Roger Antonsen conjectured that states 0 and 2 (out of 0,1,2,3) occur with frequency 1/3.
+
+Numerical evidence supports this: 
+
+![apple_state_counts](https://github.com/timhutton/turmite-trajectories/assets/647092/834007e6-a811-4e80-b7c5-3fc78a8783f7)
+![orange_state_counts](https://github.com/timhutton/turmite-trajectories/assets/647092/8331b120-ec4e-4b4d-b221-bf6ee45b8e2f)
+
+Time-averaged ratios:
+Orange: 0.331818101, 0.180414278, 0.334082881, 0.153684741
+Apple: 0.332079534, 0.180216676, 0.335028116, 0.152675674
+
+So it does seem that states 0 and 2 have a ratio of 0.33.. over all visited cells. And that the same ratios are seen in the apple and orange cases. And that states 1 and 3 have stable frequencies of 0.18.. and 0.15.. respectively.
