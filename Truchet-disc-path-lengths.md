@@ -25,6 +25,12 @@ loop length per unit area | R=50 | R=100 | R=200 | R=400 | R=800
 
 We can see that the loops get proportionally smaller relative to the area of the disc.
 
+As a graph:
+
+![image](https://github.com/timhutton/turmite-trajectories/assets/647092/2bf9f91b-ba01-42d8-890a-800561e6e6c2)
+
 ## Discussion
 
 If this sort of path length analysis applies to LLRR when growing an orange, it implies that as the orange becomes large it will become unstable and deform, as the turmite will hit the boundary more often than it travels around the whole disc. (I think.)
+
+One interesting thing I notice is that all the graphs seem to have a plateau at around 330.
