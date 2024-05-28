@@ -26,6 +26,18 @@ From this very limited sample we notice that quite often the paths are very long
 
 As the turmite flips the Truchet tiles it will change the path but not those statistical properties. Thus a disc will tend to grow from its center, not the turmite's position?
 
+My previous mental model of a random walk was: take steps N/S/E/W at random. After N steps the centroid of the walk would be at the starting position. For a turmite near the edge of a disc this would cause more growth on that side, which is not what we see.
+
+Instead a path on a Truchet tiling in a random disc surrounded by state 0 is more like: pack a long piece of string into a small container. The turmite will travel around inside the disc a lot before returning to the starting position. The centroid of those walks will be biased towards the center of the disc, and only weakly to the starting position.
+
+This model makes a prediction: For a growing blob of any shape surrounded by state 0 the eventual disc will be centered on the centroid of the original blob, irrespective of the initial position of the turmite. (Maybe not *any* shape but shapes without bottlenecks.)
+
+Experiment 3: For a disc of random states in a field of state 0, all the paths are loops. How does the expected path length vary with disc size? If it is proportional to the area of the disc then this might be supporting evidence for the above reasoning. If very large discs have shorter paths then we would instead expect large discs to become unstable over time and deform.
+
+Some study of path lengths in Truchet tiling:
+- Pickover, C. A. "Picturing Randomness with Truchet Tiles." J. Recr. Math. 21, 256-259, 1989. (I can't find a copy.)
+- W. Patrick Hooper "Truchet Tilings and Renormalization" https://arxiv.org/abs/1103.6046
+
 Work in progress! Not a proof!
 
 Commit: 4342ece (HEAD -> starting_disc, origin/starting_disc) Larger world
