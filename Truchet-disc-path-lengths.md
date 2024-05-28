@@ -33,9 +33,7 @@ As a graph:
 
 ## Discussion
 
-If this sort of path length analysis applies to LLRR when growing an orange, it implies that as the orange becomes large it will become unstable and deform, as the turmite will hit the boundary more often than it travels around the whole disc. (I think.)
-
-One interesting thing I notice is that all the graphs seem to have a plateau at around 330.
+If this sort of path length analysis applies to LLRR when growing an orange then I think it implies that as the orange becomes large it will become unstable and deform, as the turmite will hit the boundary more often than it travels around the whole disc.
 
 ## Prior work
 
