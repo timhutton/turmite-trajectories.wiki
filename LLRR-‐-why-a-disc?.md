@@ -1,3 +1,5 @@
+Work in progress! Not a proof! Not even a coherent argument at this point.
+
 # Is there a satisfying explanation for why LLRR makes a disc when the starting field has some random states?
 
 LLRR on a field of all state 0 gives the almost-cardioid, the 'apple'. If we tweak some of the states it makes a disc instead, the 'orange'. Why? Why doesn't the disc elongate or deform over time?
@@ -24,7 +26,7 @@ On a larger disc:
 
 From this very limited sample we notice that quite often the paths are very long and reach across the disc. By the time the disc has grown by one cell all around the centroid of the path taken will be very close to the center of the disc, unlike for the same number of steps with a random walk. [Can we measure this? Prove this?]
 
-As the turmite flips the Truchet tiles it will change the path but not those statistical properties. Thus a disc will tend to grow from its center, not the turmite's position?
+As the turmite flips the Truchet tiles it will change the path. But flips are somewhat infrequent? 
 
 My previous mental model of a random walk was: take steps N/S/E/W at random. After N steps the centroid of the walk would be at the starting position. For a turmite near the edge of a disc this would cause more growth on that side, which is not what we see.
 
@@ -38,6 +40,5 @@ Some study of path lengths in Truchet tiling:
 - Pickover, C. A. "Picturing Randomness with Truchet Tiles." J. Recr. Math. 21, 256-259, 1989. (I can't find a copy.)
 - W. Patrick Hooper "Truchet Tilings and Renormalization" https://arxiv.org/abs/1103.6046
 
-Work in progress! Not a proof!
 
 Commit: 4342ece (HEAD -> starting_disc, origin/starting_disc) Larger world
