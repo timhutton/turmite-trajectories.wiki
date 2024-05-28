@@ -2,7 +2,7 @@ Take an infinite Truchet tiling all in the same state. Randomly flip tiles insid
 
 Some example paths:
 
-![random_truchet_disc_paths](https://github.com/timhutton/turmite-trajectories/assets/647092/dc52a478-9928-4d04-8817-8946e1bebe81)
+<img height="370" src="https://github.com/timhutton/turmite-trajectories/assets/647092/dc52a478-9928-4d04-8817-8946e1bebe81" />
 
 ## Results:
 
