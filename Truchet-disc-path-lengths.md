@@ -8,6 +8,8 @@ Some example paths:
 
 For a disc of radius R with measured area on the grid A, we find the loop length relative to A. Then for different disc sizes we take 10k samples and make a histogram.
 
+See path_lengths.cpp at commit 73bbd7d (HEAD -> starting_disc, origin/starting_disc) Output histogram instead of raw values.
+
 ## Results:
 
 loop length per unit area | R=50 | R=100 | R=200 | R=400 | R=800
