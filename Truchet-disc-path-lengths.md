@@ -40,4 +40,5 @@ One interesting thing I notice is that all the graphs seem to have a plateau at 
 ## References
 
 [1] Pickover, C. A. "Picturing Randomness with Truchet Tiles." J. Recr. Math. 21, 256-259, 1989. (I can't find a copy.)
+
 [2] https://mathworld.wolfram.com/TruchetTiling.html
