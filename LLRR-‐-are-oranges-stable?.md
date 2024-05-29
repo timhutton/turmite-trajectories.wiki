@@ -1,5 +1,11 @@
-LLRR with a perturbation causes the growth of a disc. These seem quite robust and stable but is that always true, or do they deform when they get large? See the other wiki pages for related experiments.
+LLRR with a perturbation causes the growth of a disc. These seem quite robust and stable but is that always true, or do they deform when they get large? See the other wiki pages for related experiments and thoughts.
 
-Experiment: Try to measure this directly. Run very large oranges. Measure their eccentricity. TODO
+### Experiment 1:
 
-Effort: Try to understand the causes of disc growth. Find something to measure that will tell us if these causes apply to the same extent at larger sizes.
+Try to measure this directly. Run very large oranges. Measure their eccentricity. TODO
+
+### Effort:
+
+Try to understand the causes of disc growth. Find something to measure that will tell us if these causes apply to the same extent at larger sizes.
+
+Compared to a usual random walk on a grid, paths on a Truchet tiling appear as if repelled by the boundary. Thus the turmite will spend more time moving around inside the orange than growing it, compared to a random walk. But how to quantify this and decide what it tells us about instability?
