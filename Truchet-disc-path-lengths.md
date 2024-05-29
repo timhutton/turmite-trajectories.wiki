@@ -35,6 +35,8 @@ As a graph:
 
 If this sort of path length analysis applies to LLRR when growing an orange then I think it implies that as the orange becomes large it will become unstable and deform, as the turmite will hit the boundary more often than it travels around the whole disc.
 
+TODO: repeat analysis for expected proportion of L and R cells seen in LLRR. (See [LLRR - frequency of states](https://github.com/timhutton/turmite-trajectories/wiki/LLRR-%E2%80%90-frequency-of-states).)
+
 ## Prior work
 
 On an infinite randomized grid, Pickover [1] found that "the fraction of closed circles is approximately 0.054 and the fraction of dumbbell shapes is approximately 0.0125" (reported in [2]).
