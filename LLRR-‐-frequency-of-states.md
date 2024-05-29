@@ -20,7 +20,7 @@ One important implication of this is that hot cells (those about to flip their T
 hot: | 0.334011 | 0.333043
 cold: | 0.665989 | 0.666957
 
-Another interesting observation is that L tiles (states 0 and 1) are more likely than R tiles (states 2 and 3):
+Another interesting observation is that L tiles (states 0 and 1) are more common than R tiles (states 2 and 3):
 
   | orange | apple
 -- | -- | --
