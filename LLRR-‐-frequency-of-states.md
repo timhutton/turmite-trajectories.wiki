@@ -27,3 +27,6 @@ Another interesting observation is that L tiles (states 0 and 1) are more likely
 L: | 0.511656 | 0.511202
 R: | 0.488344 | 0.488798
 
+![image](https://github.com/timhutton/turmite-trajectories/assets/647092/52b15820-2aac-4829-924b-e115519a2c67)
+
+
