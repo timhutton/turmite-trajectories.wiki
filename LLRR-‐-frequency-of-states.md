@@ -13,7 +13,7 @@ Apple: 0.332079534, 0.180216676, 0.335028116, 0.152675674
 
 So it does seem that states 0 and 2 have a ratio of 0.33.. over all visited cells. And that the same ratios are seen in the apple and orange cases. And that states 1 and 3 have stable frequencies of 0.18.. and 0.15.. respectively.
 
-One important implication of this is that hot cells (those about to flip their Truchet tile) are less common than cold cells:
+One important implication of this is that hot cells (states 1 and 3, those about to flip their Truchet tile) are less common than cold cells:
 
   | orange | apple
 -- | -- | --
