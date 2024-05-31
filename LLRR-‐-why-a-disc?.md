@@ -34,7 +34,7 @@ From this very limited sample we notice that quite often the paths are very long
 
 As the turmite flips the Truchet tiles it will change the path. But flips are somewhat infrequent? Hot cells (states 1 and 3) are only a third of all the cells in the visited area. (See [LLRR - frequency of states](https://github.com/timhutton/turmite-trajectories/wiki/LLRR-%E2%80%90-frequency-of-states).)
 
-My previous mental model of a random walk was: take steps N/S/E/W at random. After N steps the centroid of the walk would be at the starting position. For a turmite near the edge of a disc this would cause more growth on that side, which is not what we see.
+My previous mental model of a random walk was: take steps N/S/E/W at random. After many steps the centroid of the walk would be at the starting position, on average. For a turmite near the edge of a disc this would cause more growth on that side, which is not what we see!
 
 Instead a path on a Truchet tiling in a random disc surrounded by state 0 is more like: pack a long piece of string into a small container. The turmite will travel around inside the disc a lot before returning to the starting position. The centroid of those walks will be biased towards the center of the disc, and only weakly to the starting position.
 
