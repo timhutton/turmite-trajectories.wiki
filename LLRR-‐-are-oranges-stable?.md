@@ -2,7 +2,17 @@ LLRR with a perturbation causes the growth of a disc. These seem quite robust an
 
 ### Experiment 1:
 
-Try to measure this directly. Run very large oranges. Measure their eccentricity. TODO
+Try to measure this directly. Run very large oranges. Measure their eccentricity.
+
+#### Run 1:
+
+Commit d7c83cc (HEAD -> orange_instability, origin/orange_instability) Parameters for very large oranges.
+
+At 9 trillion steps (~24hr)
+- Original center: 6000, 6000
+- Measured: left = 649, right = 11402, top = 641, bottom = 11394
+- Calculated: width = 10753, height = 10753, new center = 6026, 6018
+- Shows significant drift from original position but still seems circular.
 
 ### Effort:
 
