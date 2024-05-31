@@ -14,6 +14,13 @@ At 9 trillion steps (~24hr)
 - Calculated: width = 10753, height = 10753, new center = 6026, 6018
 - Shows significant drift from original position but still seems circular.
 
+![image](https://github.com/timhutton/turmite-trajectories/assets/647092/22cbda63-e173-4fc2-8211-8f06c520a504)
+![image](https://github.com/timhutton/turmite-trajectories/assets/647092/db7f7e00-d906-45e1-a52b-82181f0ca9bb)
+
+White circle: centered at 6000, 6000 (and too big). Blue circle: centered at 6026, 6018 (and slightly too small).
+
+
+
 ### Effort:
 
 Try to understand the causes of disc growth. Find something to measure that will tell us if these causes apply to the same extent at larger sizes.
