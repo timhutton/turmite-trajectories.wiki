@@ -44,6 +44,8 @@ This model makes a prediction: For a growing blob of any shape surrounded by sta
 
 For a disc of random states in a field of state 0, all the paths are loops. How does the expected path length vary with disc size? If it is proportional to the area of the disc then this might be supporting evidence for the above reasoning. If very large discs have shorter paths then we would instead expect large discs to become unstable over time and deform.
 
+See: [Truchet disc path lengths](https://github.com/timhutton/turmite-trajectories/wiki/Truchet-disc-path-lengths)
+
 ## Prior work:
 
 Some study of path lengths in Truchet tiling:
