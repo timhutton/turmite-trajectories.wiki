@@ -29,4 +29,7 @@ R: | 0.488344 | 0.488798
 
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/52b15820-2aac-4829-924b-e115519a2c67)
 
+### Open Questions:
 
+1. Why do we see this pattern of frequencies in LLRR? Why is cold more common than hot?
+2. If we start on a field of state 2 (turn right, cold) do we see R as more frequent than L?
