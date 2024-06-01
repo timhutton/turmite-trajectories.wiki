@@ -30,7 +30,7 @@ Radius of blob deviates by up to 5 pixels, or 0.08%.
 
 I'm not sure this is significant. I'd want to see consistent deviatation for a continuous range of angles. We see this slightly for 0-40 degrees but it's not very convincing - it is not far outside the noise.
 
-Need to run for longer. Or if deviation is consistent over long time periods.
+Need to run for longer. Or see if deviation is consistent over long time periods?
 
 ### Effort:
 
