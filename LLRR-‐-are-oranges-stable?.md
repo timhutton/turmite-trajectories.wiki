@@ -11,7 +11,7 @@ Commit d7c83cc (HEAD -> orange_instability, origin/orange_instability) Parameter
 At 9 trillion steps (~24hr)
 - Original center: 6000, 6000
 - Measured centroid: 6023, 5988 - has moved 26 pixels from start.
-- Shows significant drift from original position but still seems circular.
+- Shows significant drift from original position but still seems circular, from visual inspection.
 
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/22cbda63-e173-4fc2-8211-8f06c520a504)
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/db7f7e00-d906-45e1-a52b-82181f0ca9bb)
