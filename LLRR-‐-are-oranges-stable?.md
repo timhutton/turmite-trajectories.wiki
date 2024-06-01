@@ -10,8 +10,7 @@ Commit d7c83cc (HEAD -> orange_instability, origin/orange_instability) Parameter
 
 At 9 trillion steps (~24hr)
 - Original center: 6000, 6000
-- Measured: left = 649, right = 11402, top = 641, bottom = 11394
-- Calculated: width = 10753, height = 10753, new center = 6026, 6018
+- Measured centroid: 6023, 5988 - has moved 26 pixels from start.
 - Shows significant drift from original position but still seems circular.
 
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/22cbda63-e173-4fc2-8211-8f06c520a504)
@@ -23,7 +22,7 @@ White circle: centered at 6000, 6000 (and too big). Blue circle: centered at 602
 
 Continuation of run 1 until 12.9 trillion steps. Analysis by analyse_bitmaps.cpp at commit a99080c (HEAD -> orange_instability, origin/orange_instability) Measured centroid. Moved LLRR-specific code out of bmp_io.h
 
-Measured centroid at 6025, 5987 - distance of 28 pixels.
+Measured centroid at 6025, 5987 - has moved 28 pixels since start.
 
 ![image](https://github.com/timhutton/turmite-trajectories/assets/647092/dda57da1-091f-44b4-8628-3dd79b661765)
 
