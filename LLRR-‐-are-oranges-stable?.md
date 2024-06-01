@@ -20,7 +20,7 @@ White circle: centered at 6000, 6000 (and too big). Blue circle: centered at 602
 
 #### Run 2:
 
-Continuation of run 1 until 12.9 trillion steps. Analysis by analyse_bitmaps.cpp at commit a99080c (HEAD -> orange_instability, origin/orange_instability) Measured centroid. Moved LLRR-specific code out of bmp_io.h
+Continuation of run 1 until 12.9 trillion steps. Analysis by analyse_bitmaps.cpp at commit 7b854a4 (HEAD -> orange_instability, origin/orange_instability) Made Statistics class. Added code to find radii.
 
 Measured centroid at 6025, 5987 - has moved 28 pixels since start.
 
