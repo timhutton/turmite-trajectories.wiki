@@ -19,6 +19,13 @@ At 9 trillion steps (~24hr)
 
 White circle: centered at 6000, 6000 (and too big). Blue circle: centered at 6026, 6018 (and slightly too small).
 
+#### Run 2:
+
+Continuation of run 1 until 12.9 trillion steps. Analysis by analyse_bitmaps.cpp at commit a99080c (HEAD -> orange_instability, origin/orange_instability) Measured centroid. Moved LLRR-specific code out of bmp_io.h
+
+Measured centroid at 6025, 5987
+
+![image](https://github.com/timhutton/turmite-trajectories/assets/647092/4e64d49a-8fea-403f-9c46-0c680e41cb82)
 
 
 ### Effort:
