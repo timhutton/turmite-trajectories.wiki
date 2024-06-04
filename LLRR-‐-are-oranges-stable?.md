@@ -39,3 +39,5 @@ Need to run for longer. Or see if deviation is consistent over long time periods
 Try to understand the causes of disc growth. Find something to measure that will tell us if these causes apply to the same extent at larger sizes.
 
 Compared to a usual random walk on a grid, paths on a Truchet tiling appear as if repelled by the boundary. Thus the turmite will spend more time moving around inside the orange than growing it, compared to a random walk. But how to quantify this and decide what it tells us about instability?
+
+Idea: Run a turmite but randomize the state of the cell it is leaving. This might lead to deformation sooner, possibly? 
