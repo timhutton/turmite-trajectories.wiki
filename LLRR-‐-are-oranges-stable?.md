@@ -18,6 +18,8 @@ At 9 trillion steps (~24hr)
 
 White circle: centered at 6000, 6000 (and too big). Blue circle: centered at 6023, 5988 (and slightly too small).
 
+Question: This drift looks visually significant but maybe this is just random fluctuation of the boundary? It would be more convincing to see larger movements.
+
 #### Run 2:
 
 Continuation of run 1 until 12.9 trillion steps. Analysis by analyse_bitmaps.cpp at commit 7b854a4 (HEAD -> orange_instability, origin/orange_instability) Made Statistics class. Added code to find radii.
@@ -28,7 +30,7 @@ Measured centroid at 6025, 5987 - has moved 28 pixels since start.
 
 Radius of blob deviates by up to 5 pixels, or 0.08%.
 
-I'm not sure this is significant. I'd want to see consistent deviatation for a continuous range of angles. We see this slightly for 0-40 degrees but it's not very convincing - it is not far outside the noise.
+I'm not sure this is significant. I'd want to see consistent deviatation for a continuous range of angles. We see this slightly for 0-40 degrees but it's not very convincing - it is not far outside the noise. You might expect the initial stages of deformation to be an elongation, ie bulges that are 180 degrees separated.
 
 Need to run for longer. Or see if deviation is consistent over long time periods?
 
