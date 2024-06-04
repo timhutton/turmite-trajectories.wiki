@@ -4,13 +4,15 @@ Work in progress! Not a proof! Not even a coherent argument at this point.
 
 LLRR on a field of all state 0 gives the almost-cardioid, the 'apple'. If we tweak some of the states it makes a disc instead, the 'orange'. Why? Why doesn't the disc elongate or deform over time?
 
-<!--
+### Experiment 0:
+
 By looking at the trails (the last 10k steps of each million steps) we notice that the turmite seems to return to the origin far more than we might expect for a random path:
 
 ![orange_growth_with_paths_smaller2](https://github.com/timhutton/turmite-trajectories/assets/647092/ea47ca77-6a03-4dbc-87c6-d5973754d57e)
 
 How does the turmite navigate back to the origin so frequently?
--->
+
+Note: Below experiments seem to contradict this finding. Maybe it is just a visual illusion.
 
 ### Experiment 1:
 
