@@ -22,6 +22,10 @@ If we initialize the turmite off-center inside a disc of random states (uniform 
 
 This simple result actually tells us lots about why it makes a disc. It tells us that it is not some pattern of states that allows the turmite to return to the origin every time (as I originally conjectured). It tells us that the pattern of states in the disc isn't relevant at all (since here it is randomized) and the circular growth must be the result of the statistical nature of the random walk the turmite makes.
 
+TODO: use expected probabilities of each state in the disc. (And also try with different distributions.)
+
+TODO: verify that this finding holds for many runs and state probabilities.
+
 ### Experiment 2:
 
 Let's look at the Truchet tiling (from the Further Travels with my Ant paper) for a disc of random states in a field of state 0. The path ahead of the off-center turmite (discounting changes it will make) is shown.
