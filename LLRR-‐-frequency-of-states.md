@@ -33,3 +33,4 @@ R: | 0.488344 | 0.488798
 
 1. Why do we see this pattern of frequencies in LLRR? Why is cold more common than hot?
 2. If we start on a field of state 2 (turn right, cold) do we see R as more frequent than L?
+3. [From Jim] Is the 1/3, x, 1/3, 1/3 - x pattern found uniformly throughout the growing apple / orange? Or does it only show up when you look in the bulk? It would be very interesting if the “x” had different values near the origin as opposed to far away.
