@@ -40,4 +40,6 @@ Try to understand the causes of disc growth. Find something to measure that will
 
 Compared to a usual random walk on a grid, paths on a Truchet tiling appear as if repelled by the boundary. Thus the turmite will spend more time moving around inside the orange than growing it, compared to a random walk. But how to quantify this and decide what it tells us about instability?
 
-Idea: Run a turmite but randomize the state of the cell it is leaving. This might lead to deformation sooner, possibly? 
+Idea: Run a turmite but randomize the state of the cell it is leaving. This might lead to deformation sooner, possibly?
+
+TODO: Add noise to the background. At some threshold (e.g. 50%) is there a point at which the turmite no longer grows a disc?
