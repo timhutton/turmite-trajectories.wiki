@@ -2,7 +2,7 @@ LLRR with a perturbation causes the growth of a disc. These seem quite robust an
 
 ### Experiment 0:
 
-By adding background noise before starting the turmite, we can see that oranges are not unconditionally stable. This animation shows the turmite after 10M steps, each time starting from a world with more noise:
+By adding background noise before starting the turmite, we can see that oranges are not unconditionally stable. This animation shows the turmite after 10M steps, with each frame starting from a world with more noise:
 
 ![noise](https://github.com/timhutton/turmite-trajectories/assets/647092/e4fccf2f-269c-48ae-9f76-839d83bf46be)
 
