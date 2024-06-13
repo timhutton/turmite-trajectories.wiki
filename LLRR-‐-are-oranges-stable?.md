@@ -38,7 +38,11 @@ Radius of blob deviates by up to 5 pixels, or 0.08%.
 
 I'm not sure this is significant. I'd want to see consistent deviatation for a continuous range of angles. We see this slightly for 0-40 degrees but it's not very convincing - it is not far outside the noise. You might expect the initial stages of deformation to be an elongation, ie bulges that are 180 degrees separated.
 
-Need to run for longer. Or see if deviation is consistent over long time periods?
+Need to run for longer. Or see if deviation is consistent over long time periods? 
+
+Jim Propp says: "It's possible that deformations of oranges are mesoscopic: growing to infinity in absolute terms but shrinking to zero in relative terms. Ditto for the drift of the disk's center."
+
+Can we get numerical evidence for/against this? Maybe measure the eccentricity of the blob over time (some version based on max and min radii) and see if it tends to increase or decrease. Because small deviations will tend to change/disappear, it is the gross deformations that we expect to be the first evidence. Maybe show that with high noise the deformation grows, and see how that changes with the noise level.
 
 ### Effort:
 
