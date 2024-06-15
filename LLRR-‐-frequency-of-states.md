@@ -29,11 +29,10 @@ Another interesting observation is that L tiles (states 0 and 1) are more common
 L: | 0.511656 | 0.511202
 R: | 0.488344 | 0.488798
 
-![image](https://github.com/timhutton/turmite-trajectories/assets/647092/52b15820-2aac-4829-924b-e115519a2c67)
+If we start the turmite on a background of state 3 (right, cold) then these proportions are switched.
 
 ### Open Questions:
 
 1. Why do we see this pattern of frequencies in LLRR? Why is cold more common than hot?
-2. If we start on a field of state 2 (turn right, cold) do we see R as more frequent than L?
-3. [From Jim] Is the 1/3, x, 1/3, 1/3 - x pattern found uniformly throughout the growing apple / orange? Or does it only show up when you look in the bulk? It would be very interesting if the “x” had different values near the origin as opposed to far away.
+2. [From Jim] Is the 1/3, x, 1/3, 1/3 - x pattern found uniformly throughout the growing apple / orange? Or does it only show up when you look in the bulk? It would be very interesting if the “x” had different values near the origin as opposed to far away.
     - Note that 'x' here is the L/R difference.
