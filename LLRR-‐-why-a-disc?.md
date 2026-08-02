@@ -4,6 +4,8 @@ Work in progress! Not a proof! Not even a coherent argument at this point.
 
 LLRR on a field of all state 0 gives the almost-cardioid, the 'apple'. If we tweak some of the states it makes a disc instead, the 'orange'. Why? Why doesn't the disc elongate or deform over time?
 
+Greg Turk asks (August 2026): "Another mystery about the disc shaped growth is why there is no obvious directional bias due to the underlying grid.  It takes fewer steps to get to the border when traveling directly along the horizontal or vertical direction.  It takes more steps to get to the border along a diagonal.  So why doesn’t it grow into a rounded diamond shape?"
+
 ### Experiment 0:
 
 By looking at the trails (the last 10k steps of each million steps) we notice that the turmite seems to return to the origin far more than we might expect for a random path:
